@@ -1,0 +1,1629 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #fff;
+}
+
+/* Fonts */
+
+h1, h2, h3, p, a{
+    color: #000;
+}
+p {
+    font-family: 'lato', sans-serif;
+    font-weight: 400;
+}
+h1, h2, h3{
+    font-family: 'Raleway', sans-serif;
+}
+a{
+    font-family: 'lato', sans-serif;
+    text-decoration: unset;
+}
+
+
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+/*  Header  */
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    position: relative;
+}
+
+.hamburger {
+    display: none; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white;
+}
+
+
+#main-header {
+    z-index: 2;
+    position: relative;
+}
+#main-header .container-fluid row.d-flex {
+    justify-content: space-around;
+    align-items: center;
+    
+}
+#main-header .container-fluid {
+    max-width: 100%;
+}
+
+#main-header nav ul li {
+    list-style: none;
+    font-size: 22px;
+    color: #fff;
+}
+#main-header nav ul li a {
+    color: #fff;
+}
+#main-header .gap-5.nav-links {
+    gap: 4rem !important;
+}
+#main-header nav {
+    left: 0px;
+    position: relative;
+    gap: 4rem !important;
+}
+#main-header nav ul {
+    margin-bottom: 0px;
+    padding: 0px;
+}
+#main-header button {
+    background-color: #0B50D8;
+    padding: 10px 10px 10px 40px;
+    border-radius: 60px;
+    border: unset;
+}
+.header-btn i.fa.fa-arrow-right {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 11px 0px;
+    width: 40px;
+    margin-left: 11px;
+    transform: rotate(321deg);
+    color: #0B50D8;
+}
+
+.header-btn a {
+    font-size: 22px;
+    color: #fff;
+}
+#main-header button:hover i.fa.fa-arrow-right {
+    transform: rotate(0deg);
+}
+#main-header button:hover {
+    background-color: transparent;
+}
+.banner-btn button:hover {
+    transition: 0.8s;
+}
+button.choose-btn:hover {
+    transition: 0.8s;
+}
+button.purple-btn-bg:hover {
+    transition: 0.8s;
+}
+button.subs-btn-simple:hover {
+    transition: 0.8s;
+}
+#main-header button:hover {
+    transition: 0.8s;
+}
+#main-header nav ul li a:active, #main-header nav ul li a:hover {
+    color: #0B50D8;
+    font-weight: 500;
+}
+
+
+/*  Banner  */
+
+#main-banner .container-fluid {
+    width: 92%;
+}
+
+.banner-overlap {
+    background-color: #00051A;
+    margin-top: -240px;
+    padding-top: 280px;
+    overflow: hidden;
+}
+
+.banner-overlap p, .banner-overlap h1, .banner-overlap h2, .banner-overlap h3, .banner-overlap a {
+    color: #fff;
+}
+
+.sub-head-banner {
+    background-color: #2226306e;
+    padding: 15px 40px;
+    border-radius: 50px;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+img.tunder-icon {
+    width: 14px;
+    height: 24px;
+}
+.banner-content h3  {
+    font-size: 20px;
+    margin-bottom: 0px; 
+}
+img.banner-dashboard.img-fluid {
+    max-width: 100rem;
+}
+.banner-content h1 {
+    font-size: 75px;
+    font-weight: 300;
+}
+.banner-content h1 span {
+    font-weight: 700;
+}
+.banner-content p {
+    font-size: 25px;
+    padding: 15px 0px;
+}
+
+.banner-btn button.banner-btn-1{
+    background-color:#0B50D8;
+    padding: 10px 10px 10px 40px;
+    border-radius: 60px;
+    border: unset;
+    position: relative; /* Essential for the fill effect */
+    overflow: hidden; /* Clips the fill so it stays inside border */
+    transition: all 0.3s ease;
+    cursor: pointer;
+    z-index: 1; /* Ensures text sits on top of the fill */
+}
+
+.banner-btn button.banner-btn-1:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color:#0B50D8; /* The color that fills in (Darker Purple) */
+            z-index: -1; /* Puts the fill BEHIND the text */
+            
+            /* Animation Logic */
+            transform: scaleX(0); /* Start width = 0 */
+            transform-origin: left; /* Grow from the left side */
+            transition: transform 0.4s ease-in-out;
+        }
+.banner-btn button.banner-btn-1:hover::before {
+            transform: scaleX(1); /* End width = 100% */
+        }
+
+
+
+.banner-btn button.banner-btn-1 i.fa.fa-arrow-right{
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 11px 0px;
+    width: 40px;
+    margin-left: 11px;
+    transform: rotate(321deg);
+    color: #0B50D8;
+}
+.banner-btn button.banner-btn-1 a {
+    font-size: 22px;
+}
+.banner-btn button.banner-btn-2 {
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    padding: 14px 50px;
+}
+.banner-btn {
+    gap: 15px;
+}
+
+.banner-btn button.banner-btn-2 a{
+    font-size: 22px;
+}
+.banner-btn button.banner-btn-1:hover {
+    background-color: transparent;
+}
+
+.banner-btn button.banner-btn-1:hover i.fa.fa-arrow-right {
+    transform: rotate(0deg);
+}
+.banner-btn button.banner-btn-2:hover {
+    background-color:#0B50D8;
+    border-color:#0B50D8;
+}
+.company-logo img {
+    margin: 0px 38px;
+}
+
+#company-logo-merquee {
+    background-color: #00051a;
+    padding: 60px 0px;
+}
+#company-logo-merquee h4 {
+    color: #fff;
+    text-align: center;
+}
+#company-logo-merquee img {
+    margin: 0px 30px;
+}
+marquee {
+    padding: 60px 0px 0px;
+}
+
+
+
+/* Choose Us */
+
+.choose-us {
+    margin-top: 5rem;
+}
+.choose-us .container-fluid {
+    width: 90%;
+}
+
+.banner-img {
+    top: 100px;
+    position: relative;
+}
+.choose-us-content {
+    padding: 40px 100px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.choose-us-content h4, h4.sub-heading-bg {
+    font-size: 20px;
+    background-color: #F2F2F2;
+    padding: 11px 28px;
+    border-radius: 30px;
+    color: #000;
+    font-weight: 400;
+    border: 1px solid #D8D8D8;
+}
+.choose-us-content h2 {
+    font-size: 70px;
+    font-weight: 300;
+}
+.choose-us-content h2 span {
+    color: #0B50D8;
+    font-weight: 600;
+}
+.choose-us-content p {
+    font-size: 20px;
+    width: 90%;
+    color: #7c7b7b;
+    font-weight: 400;
+}
+
+summary span {
+        content: '';
+        width: 22px;
+        display: block;
+        height: 2px;
+        color: #000;
+        background: black;
+}
+summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+details {
+    max-width: 100%;
+    width: 100%;
+        padding: 15px 0px;
+}
+
+summary .plus span:nth-child(1) {
+    transform: rotate(90deg);
+    right: 0px;
+    position: relative;
+    top: 2px;
+}
+details[open] summary .plus span:nth-child(1) {
+    transform: rotate(55deg);
+    right: -0px;
+    transition: 0.5s;
+}
+
+details[open] summary .plus span:nth-child(2) {
+    transform: rotate(131deg);
+    transition: 0.5s;
+}
+.choose-us details h5 {
+    font-size: 25px;
+    padding: 0px 0px 0px;
+}
+.info-box-main {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.info-box-content p {
+    font-size: 18px;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+.info-box-main h5 {
+    font-size: 20px !important;
+    margin-bottom: 0px !important;
+}
+
+.info-box {
+    width: 100%;
+    max-width: 100%;
+    padding: 40px 0px;
+    gap: 20px;
+    flex-direction: column;
+    display: flex;
+}
+
+.info-box-main img {
+    width: 8%;
+}
+
+/* Bussniess */
+#business-industry .container-fluid {
+    width: 90%;
+}
+.main-sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 0px 40px;
+    gap: 150px;
+}
+.industry-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.industry-content h2 {
+    font-size: 65px;
+    font-weight: 300;
+    color: #fff;
+}
+.main-sec-head p {
+    color: #fff;
+    font-size: 20px;
+}
+.industry-content h2 span {
+    color: #0b50d8;
+    font-weight: 600;
+}
+#business-industry {
+    margin: 3rem 2rem;
+    background-color: #00051A;
+    border-radius: 52px;
+}
+.business-inds {
+    margin: 0px 12px 80px;
+}
+
+.business-inds .indst-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.indst-content h3 {
+    color: #fff;
+    font-size: 22px;
+}
+
+.indst-content {
+    padding: 20px 20px 20px 30px;
+    background-color: #ffffff29;
+    border-radius: 0px 0px 40px 40px;
+}
+.business-inds img {
+    width: 100%;
+}
+.business-inds i.fa.fa-arrow-right {
+    color: #fff;
+    padding: 14px 0px;
+    background-color: #0b50d8;
+    width: 46px;
+    border-radius: 40px;
+    transform: rotate(325deg);
+}
+.business-inds:hover i.fa.fa-arrow-right {
+    transform: rotate(0deg);
+    transition: 0.8s;
+}
+section#about {
+    margin: 0px;
+}
+
+
+
+
+
+
+
+
+/* WorldWide */
+
+.text-img-sec .container-fluid {
+    max-width: 90%;
+}
+.text-img-sec {
+    margin: 5rem 0px 5rem;
+    position: relative;
+}
+.text-img-sec .worldwide-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-right: 120px;
+}
+
+h2.content-heading {
+    font-size: 70px;
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+h2.content-heading span {
+    font-weight: 600;
+    color: #0b50d8;
+}
+p.content-text {
+    font-size: 20px;
+    font-weight: 300;
+    padding-bottom: 10px;
+}
+
+button.purple-btn-bg {
+    background-color: #0b50d8;
+    padding: 14px 35px;
+    border: 1px solid #0b50d8;
+    border-radius: 40px;
+}
+
+button.purple-btn-bg a {
+    font-size: 20px;
+    color: #fff !important;
+    font-weight: 400;
+}
+button.purple-btn-bg:hover {
+    background-color: #fff;
+}
+button.purple-btn-bg:hover a {
+    color: #0b50d8 !important;
+}
+
+img.worldwide-globe {
+    width: 100%;
+    animation: spin-globe 60s linear infinite;
+}
+
+.worldwide-img:before {
+    content: url(assets/purple-bg.png);
+    max-width: 10px;
+    height: 0px;
+    position: absolute;
+    display: block;
+    top: -510px;
+    align-items: center;
+    left: 110px;
+    z-index: -1;
+}
+#customer .worldwide-content {
+    padding: 0px 0px 0px 100px;
+}
+
+
+/* Testimonial */
+
+#testimonial .contaier-fluid {
+    width: 90%;
+    margin: 0px auto;
+}
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0px;
+}
+.testimonial-content h2 {
+    font-size: 60px;
+    font-weight: 300;
+}
+.testimonial-content h2 span {
+    color: #0b50d8;
+    font-weight: 600;
+}
+#testimonial {
+    padding: 2rem 0rem 5rem;
+}
+.swiper.mySwiper .swiper-slide.swiper-slide-visible {
+    text-align: center;
+}
+.testimonial-slider-content h5 {
+    background-color: #0b50d8;
+    margin-bottom: 3rem;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 27px;
+}
+.testimonial-review-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 10px 100px 10px 80px;
+}
+.testimonial-review-content p.review {
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 3rem;
+}
+.testimonial-review-content h4 {
+    font-size: 28px;
+}
+
+.testimonial-review-content p {
+    font-size: 20px;
+}
+.swiper-button-next {
+    bottom: -28px !important;
+    position: relative !important;
+    font-size: 20px;
+    left: 145px !important;
+    border-radius: 30px;
+    background-color: #0b50d8;
+    color: #fff !important;
+}
+
+svg.swiper-navigation-icon {
+    height: 50% !important;
+}
+.swiper-button-prev.swiper-button-disabled, .swiper-button-prev {
+    position: relative !important;
+    border: 1px solid #929292;
+    border-radius: 30px;
+    left: 80px !important;
+    bottom: -5px !important;
+    background-color: #929292;
+    color: #343434 !important;
+}
+
+
+/* Footer */
+
+#footer {
+    background-image: url('/assets/images/SeaWire-Footer-07.png');
+}
+.contact-footer h2 {
+    font-size: 65px;
+    color: #fff;
+    font-weight: 300;
+    width: 50%;
+    text-align: left;
+}
+.footer-btn button {
+    padding: 16px 45px;
+    border-radius: 40px
+}
+.footer-btn button:nth-child(1) {
+    background-color: #0b50d8;
+    border: 1px solid #0b50d8;
+}
+.footer-btn button:nth-child(2) {
+    background: transparent;
+    border: 1px solid #fff;
+}
+.footer-btn button:nth-child(1):hover {
+    background: transparent;
+    border: 1px solid #fff;
+    transition: 0.8s;
+}
+.footer-btn button:nth-child(2):hover {
+    background-color: #0b50d8;
+    border: 1px solid #0b50d8;
+    transition: 0.8s;
+}
+
+
+.footer-btn {
+    gap: 15px;
+    display: flex;
+}
+.contact-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px 80px;
+    border-bottom: 1px solid;
+}
+.contact-footer h2 span {
+    color: #0b50d8;
+    font-weight: 600;
+}
+.footer-btn button a {
+    color: #fff;
+    font-size: 22px;
+}
+#footer .container-fluid {
+    max-width: 90%;
+    align-items: center;
+    text-align: center;
+    padding: 70px 0px 0px;
+}
+.footer-content a {
+    color: #ffffff;
+}
+.footer-content p {
+    width: 36%;
+    margin: auto;
+    font-size: 20px;
+}
+.social-icon {
+    gap: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer-content {
+    margin-bottom: 20px;
+    border-bottom: 1px solid;
+    padding: 50px 0px;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    color: #fff;
+    padding: 25px 10px 10px;
+    list-style: none;
+    font-size: 20px;
+    font-weight: 400;
+}
+.footer-content p {
+    color: #ffffffa6;
+    margin-top: 20px;
+}
+.copyright p {
+    color: #ffffffa6;
+    font-size: 18px;
+}
+.copyright {
+    margin: 30px 0px 10px;
+}
+
+
+
+
+@media (max-width: 1800px)
+{
+
+
+.banner-content h1 {
+    font-size: 68px;
+}
+.industry-content h2 {
+    font-size: 60px;;
+}
+h2.content-heading {
+    font-size: 62px;
+}
+.main-sec-head {
+    gap: 60px;
+}
+.main-sec-head p {
+    width: 80%;
+}
+
+
+}
+@media (max-width: 1650px)
+{
+    
+    .banner-content h1 {
+        font-size: 60px;
+    }
+    #main-header .gap-5.nav-links {
+    gap: 3rem !important;
+    }
+    #main-header nav ul li {
+    font-size: 20px;
+    }
+    .choose-us-content {
+    padding: 40px 60px 0px 50px;
+    }
+    .header-btn a {
+    font-size: 20px;
+    }
+    .banner-btn button.banner-btn-1 a, .banner-btn button.banner-btn-2 a {
+    font-size: 20px;
+    }
+    h2.content-heading {
+        font-size: 52px;
+    }
+    .industry-content h2 {
+        font-size: 52px;
+    }
+    .testimonial-content h2 {
+    font-size: 52px;
+    }
+    .testimonial-review-content {
+    padding: 10px 60px 10px 60px;
+    }
+.testimonial-review-content p.review {
+    font-size: 34px;
+}
+
+
+}
+@media (max-width: 1550px)
+{
+
+
+
+}
+@media (max-width: 1440px)
+{
+
+    #main-header .gap-5.nav-links {
+        gap: 2rem !important;
+    }
+        #main-header nav ul li {
+        font-size: 18px;
+    }
+    #main-header button {
+    padding: 8px 8px 8px 30px;
+    }
+    .header-btn a {
+        font-size: 18px;
+    }
+    .banner-content h1 {
+        font-size: 52px;
+    }
+    .banner-content h3 {
+    font-size: 18px;
+    }
+    img.tunder-icon {
+    width: 10px;
+    height: 20px;
+    }
+        .banner-btn button.banner-btn-1 a, .banner-btn button.banner-btn-2 a {
+        font-size: 18px;
+    }
+    .banner-content p {
+    font-size: 22px;
+    }
+    .footer-content p {
+    width: 50%;
+}
+.logo img {
+    width: 90%;
+}
+
+
+
+}
+@media (max-width: 1366px)
+{	
+
+.choose-us-content p {
+    font-size: 18px;
+}
+.choose-us details h5 {
+    font-size: 22px;
+}
+h2.content-heading {
+    font-size: 46px;
+}
+.choose-us-content h4, h4.sub-heading-bg {
+    font-size: 18px;
+}
+button.purple-btn-bg a {
+    font-size: 18px;
+}
+.industry-content h2 {
+    font-size: 48px;
+}
+.indst-content h3 {
+    font-size: 20px;
+}
+.testimonial-content h2 {
+    font-size: 48px;
+}
+    .testimonial-review-content p.review {
+        font-size: 30px;
+    }
+.contact-footer h2 {
+    font-size: 55px;
+}
+.footer-btn button a {
+    font-size: 20px;
+}
+.text-img-sec .worldwide-content {
+    padding-right: 110px;
+}
+
+
+
+}
+@media (max-width: 1336px)
+{
+
+.text-img-sec .worldwide-content {
+    padding-right: 90px;
+}
+    .choose-us-content h4, h4.sub-heading-bg {
+        font-size: 16px;
+    }
+    .banner-content h1 {
+        font-size: 48px;
+    }
+        .choose-us-content {
+        padding: 0px 50px 0px 30px;
+    }
+    #customer .worldwide-content {
+    padding: 0px 0px 0px 50px;
+    }
+
+}
+@media (max-width: 1280px)
+{
+
+.header-btn a {
+        font-size: 16px;
+}
+    #main-header button {
+        padding: 6px 8px 6px 25px;
+    }
+        .banner-content p {
+        font-size: 20px;
+    }
+        h2.content-heading {
+        font-size: 42px;
+        padding-bottom: 0px;
+    }
+        .choose-us-content {
+        padding: 0px 20px 0px 30px;
+    }
+        .industry-content h2 {
+        font-size: 42px;
+    }
+    .main-sec-head p {
+    font-size: 18px;
+    }
+        .indst-content h3 {
+        font-size: 18px;
+    }
+    p.content-text {
+    font-size: 18px;
+    }
+    .text-img-sec .worldwide-content {
+        padding-right: 60px;
+    }
+    .contact-footer h2 {
+        font-size: 46px;
+    }
+    .footer-btn button {
+    padding: 15px 35px;
+    border-radius: 40px;
+    }
+    .footer-btn button a {
+        font-size: 18px;
+    }
+    .banner-btn button.banner-btn-1 {
+    padding: 8px 10px 8px 30px;
+}
+.banner-btn button.banner-btn-2 {
+    padding: 8px 40px;
+}
+.indst-content {
+    padding: 18px 10px 15px 20px;
+    border-radius: 0px 0px 25px 25px;
+}
+button.purple-btn-bg {
+    padding: 10px 30px;
+}
+.testimonial-content {
+    padding: 0px 0px 40px;
+}
+
+
+}
+@media (max-width: 1115px)
+{	
+
+.logo {
+    width: 20%;
+}
+#main-header .gap-5.nav-links {
+        gap: 1rem !important;
+    }
+    .logo img {
+    width: 100%;
+}
+    #main-header nav ul li {
+        font-size: 16px;
+    }
+        .banner-content h1 {
+        font-size: 42px;
+    }
+        .banner-content h3 {
+        font-size: 16px;
+    }
+        .banner-btn button.banner-btn-1 a, .banner-btn button.banner-btn-2 a {
+        font-size: 16px;
+    }
+        .choose-us-content {
+        padding: 0px 0px 0px 30px;
+    }
+        h2.content-heading {
+        font-size: 38px;
+        padding-bottom: 0px;
+    }
+    .choose-us details h5 {
+        font-size: 20px;
+    }
+    .choose-us-content p {
+        font-size: 16px;
+        margin-bottom: 0px;
+    }
+    .info-box {
+    padding: 10px 0px 0px;
+    }
+    .industry-content h2 {
+        font-size: 38px;
+    }
+        .testimonial-content h2 {
+        font-size: 40px;
+    }
+        .testimonial-review-content p.review {
+        font-size: 26px;
+    }
+        .testimonial-review-content {
+        padding: 10px 30px 10px 30px;
+    }
+    .testimonial-review-content h4 {
+    font-size: 24px;
+    }
+.testimonial-review-content p {
+    font-size: 18px;
+}
+    .testimonial-slider-content h5 {
+        margin-bottom: 1rem;
+        font-size: 16px;
+    }
+
+.swiper-button-prev.swiper-button-disabled, .swiper-button-prev {
+    left: 30px !important;
+    bottom: -5px !important;
+}
+.swiper-button-next {
+    bottom: -28px !important;
+    left: 90px !important;
+}
+    .contact-footer h2 {
+        font-size: 42px;
+    }
+    .info-box-main h5 {
+    font-size: 16px !important;
+}
+.info-box-main img {
+    width: 12%;
+}
+.choose-us-img {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.worldwide-img {
+    display: flex;
+    align-items: center;
+}
+    .footer-content p {
+        width: 60%;
+    }
+
+
+
+
+
+}
+@media (max-width: 1024px)
+{
+
+
+ #main-header nav {
+        left: 0px;
+        order: -1;
+        padding: 0px 50px 0px 20px;
+    }
+    #main-header .container-fluid row.d-flex {
+    justify-content: space-between;
+}
+
+.hamburger {
+        display: flex; /* Show hamburger on mobile */
+    }
+
+    .nav-links {
+        display: none !important; /* Force hide the d-flex list */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 100%; /* Push it below the navbar */
+        left: 0;
+        background-color: #050510; /* Match your background color */
+        padding: 20px;
+        z-index: 1000;
+        gap: 20px !important; /* Adjust gap for vertical list */
+        text-align: center;
+    }
+
+    /* This class is added by JS to show the menu */
+    .nav-links.active {
+        display: flex !important;
+        width: 280px;
+        height: 100%;
+        position: fixed;
+        top: 0px;
+        text-align: left;
+        padding: 20px 30px !important;
+        background: linear-gradient(45deg, #0b50d8, transparent);
+        align-items: flex-start;
+        backdrop-filter: blur(3px);
+    }
+    #header-container button.hamburger {
+    background-color: transparent;
+    padding: 5px 10px 5px 10px;
+}
+/* Add a smooth transition to the lines so they animate nicely */
+.hamburger span {
+    transition: all 0.3s ease-in-out;
+    transform-origin: center;
+}
+
+/* --- THE CROSS ANIMATION --- */
+
+/* 1. Rotate top line & move it down */
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+/* 2. Hide the middle line */
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+/* 3. Rotate bottom line & move it up */
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+button.hamburger.active {
+    z-index: 99999;
+    left: 0px;
+    position: fixed;
+}
+#main-header nav.navbar-container button.hamburger {
+    background-color: transparent;
+}
+
+
+
+
+
+
+
+
+.banner-overlap {
+    margin-top: -240px;
+    padding-top: 180px;
+}
+    .banner-content h1 {
+        font-size: 38px;
+    }
+    .sub-head-banner {
+    margin-bottom: 10px;
+}
+.banner-content p {
+        font-size: 18px;
+    }
+    details {
+    padding: 15px 0px 0px;
+}
+
+        .main-sec-head p {
+        font-size: 16px;
+    }
+    .industry-content h2 {
+        font-size: 34px;
+    }
+    .business-inds i.fa.fa-arrow-right {
+    padding: 10px 0px;
+    width: 36px;
+    border-radius: 40px;
+}
+.choose-us-content h4, h4.sub-heading-bg {
+    font-size: 16px;
+    padding: 8px 22px;
+}
+.business-inds {
+    margin: 0px 12px 40px;
+}
+    .text-img-sec .worldwide-content {
+        padding-right: 38px;
+    }
+        button.purple-btn-bg a {
+        font-size: 16px;
+    }
+    .testimonial-review-content p.review {
+        font-size: 24px;
+    margin-bottom: 1rem;
+    }
+    #main-header nav ul li {
+        font-size: 14px;
+    }
+    nav ul {
+    gap: 43px;
+    padding: 25px 10px 10px;
+    font-size: 16px;
+}
+.choose-us {
+    margin-top: 2rem;
+}
+.main-sec-head {
+    padding: 50px 0px 30px;
+    gap: 20px;
+}
+.logo {
+        width: 30%;
+    }
+
+
+}
+@media (max-width: 885px)
+{
+
+#main-header nav ul li {
+        font-size: 14px;
+    }
+    .banner-content h1 {
+        font-size: 34px;
+    }
+        .banner-content h3 {
+        font-size: 14px;
+    }
+        img.tunder-icon {
+        width: 8px;
+        height: 16px;
+    }
+    .banner-btn button.banner-btn-1 {
+        padding: 6px 6px 6px 24px;
+    }
+        h2.content-heading {
+        font-size: 32px;
+    }
+    .indst-content {
+        padding: 12px 10px 10px 15px;
+        border-radius: 0px 0px 16px 16px;
+    }
+    .indst-content h3 {
+        font-size: 16px;
+    }
+        p.content-text {
+        font-size: 16px;
+    }
+    .choose-us-content h4, h4.sub-heading-bg {
+        font-size: 14px;
+        padding: 8px 22px;
+    }
+        .testimonial-review-content p.review {
+        font-size: 22px;
+        margin-bottom: 1rem;
+    }
+        .testimonial-review-content h4 {
+        font-size: 20px;
+    }
+    .testimonial-review-content p {
+        font-size: 16px;
+    }
+    .testimonial-slider-content h5 {
+        margin-bottom: 1rem;
+        font-size: 15px;
+        padding: 10px 18px;
+    }
+        .contact-footer h2 {
+        font-size: 36px;
+    }
+        .footer-btn button {
+        padding: 12px 30px;
+    }
+        .footer-btn button a {
+        font-size: 16px;
+    }
+        .swiper-button-prev.swiper-button-disabled, .swiper-button-prev {
+        left: 0px !important;
+        bottom: -5px !important;
+    }
+        .swiper-button-next {
+        bottom: -28px !important;
+        left: 60px !important;
+    }
+
+
+}
+@media (max-width: 860px)
+{
+    
+    
+    .banner-content h1 {
+        font-size: 32px;
+    }
+    .choose-us details h5 {
+        font-size: 18px;
+    }
+        .testimonial-review-content {
+        padding: 10px 10px 10px 0px;
+    }
+        .choose-us-content p {
+        font-size: 14px;
+    }
+        .main-sec-head p {
+        font-size: 14px;
+    }
+        .industry-content h2 {
+        font-size: 28px;
+    }
+        .banner-content p {
+        font-size: 16px;
+    }
+    svg.swiper-navigation-icon {
+    height: 40% !important;
+}
+
+}
+@media (max-width: 840px)
+{
+
+    .banner-content h1 {
+        font-size: 30px;
+    }
+        h2.content-heading {
+        font-size: 28px;
+    }
+
+
+}
+@media (max-width: 820px)
+{
+}
+@media (max-width: 800px)
+{	
+
+.banner-btn button.banner-btn-1 i.fa.fa-arrow-right {
+    border-radius: 20px;
+    padding: 7px 0px;
+    width: 32px;
+    margin-left: 11px;
+}
+    .banner-btn button.banner-btn-1 {
+        padding: 6px 6px 6px 15px;
+    }
+        .banner-btn button.banner-btn-1 a, .banner-btn button.banner-btn-2 a {
+        font-size: 14px;
+    }
+        .banner-btn button.banner-btn-2 {
+        padding: 8px 32px;
+    }
+        .contact-footer h2 {
+        font-size: 32px;
+    }
+img.banner-dashboard.img-fluid {
+    max-width: 60rem;
+}
+    .testimonial-content h2 {
+        font-size: 32px;
+    }
+
+}
+@media (max-width: 768px)
+{
+}
+@media (max-width: 480px)
+{	
+    
+    .banner-overlap {
+        margin-top: -170px;
+        padding-top: 180px;
+    }
+        img.banner-dashboard.img-fluid {
+        max-width: 55rem;
+    }
+    header#main-header .py-5 {
+    padding-top: 1rem !important;
+    padding-bottom: 2rem !important;
+}
+    .header-btn a {
+        display: none;
+    }
+        #main-header .header-btn button {
+        padding: 6px 8px 6px 0px;
+    }
+        #main-header nav {
+        padding: 0px 0px 0px 0px;
+    }
+        .logo {
+        width: 40%;
+    }
+    .banner-content.d-flex.align-items-start.flex-column.justify-content-center {
+    align-items: center !important;
+}
+    .banner-content p {
+        text-align: center;
+        padding: 8px 0px;
+    }
+        .banner-content h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+    #company-logo-merquee img {
+    margin: 0px 10px;
+    width: 20%;
+}
+marquee {
+    padding: 20px 0px 0px;
+}
+.choose-us {
+        margin-top: 1rem;
+    }
+        .choose-us-content {
+        padding: 30px 15px 10px 15px;
+    }
+#about {
+    margin: 0px;
+    padding: 0px 0px !important;
+}
+#about .row {
+    flex-direction: column-reverse;
+}
+        .main-sec-head {
+        padding: 30px 0px 20px;
+        gap: 10px;
+        flex-direction: column;
+        width: 90%;
+        margin: 0px auto;
+    }
+        .main-sec-head p {
+        width: 100%;
+    }
+        .business-inds {
+        margin: 0px 0px 30px;
+    }
+    .text-img-sec {
+    margin: 2rem 0px 2rem;
+}
+#worldwide .row {
+    flex-direction: column-reverse;
+}
+.text-img-sec .worldwide-content {
+    padding: 20px 20px;
+}
+    #customer .worldwide-content {
+        padding: 20px 20px 10px 20px;
+    }
+    .contact-footer {
+    padding: 0px 0px 30px;
+    border-bottom: 1px solid;
+    flex-direction: column;
+    gap: 30px;
+}
+.contact-footer h2 {
+        font-size: 26px;
+        width: 80%;
+    }
+    #footer .container-fluid {
+    max-width: 90%;
+    padding: 30px 0px 0px;
+}
+    .footer-btn button {
+        padding: 10px 26px;
+    }
+        .footer-content p {
+        width: 90%;
+    }
+    .footer-content {
+    margin-bottom: 0px;
+    padding: 30px 0px;
+}
+p.content-text {
+        font-size: 14px;
+    }
+        .footer-btn button a {
+        font-size: 14px;
+    }
+
+    .sub-head-banner {
+    padding: 12px 32px;
+}
+
+
+}
+@media (max-width: 460px)
+{	
+
+    .banner-content h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+    .testimonial-content h2 {
+        font-size: 30px;
+    }
+    nav ul {
+        gap: 23px;
+        padding: 15px 10px 0px;
+        font-size: 14px;
+    }
+    img.img-fluid.footer-logo {
+    width: 80%;
+}
+
+}
+@media (max-width: 430px)
+{	
+
+    .industry-content h2 {
+        font-size: 24px;
+    }
+    h2.content-heading {
+        font-size: 26px;
+    }
+        .testimonial-review-content p.review {
+        font-size: 20px;
+    }
+    #business-industry {
+    margin: 2rem 1rem;
+    border-radius: 30px;
+}
+
+}
+@media (max-width: 425px)
+{
+}
+@media (max-width: 415px)
+{
+}
+@media (max-width: 395px)
+{	
+}
+@media (max-width: 390px)
+{
+}
+@media (max-width: 380px)
+{
+
+    .banner-content p {
+        font-size: 14px;
+    }
+        button.hamburger.active {
+        left: -10px;
+    }
+        .banner-content h3 {
+        font-size: 12px;
+    }
+
+
+}
+@media (max-width: 360px)
+{	
+}
+@media (max-width: 320px)
+{
+
+    .banner-content h1 {
+        font-size: 24px;
+    }
+    .banner-btn button.banner-btn-1 {
+        padding: 4px 4px 6px 10px;
+    }
+        .banner-btn button.banner-btn-1 i.fa.fa-arrow-right {
+        border-radius: 20px;
+        padding: 5px 0px;
+        width: 28px;
+        margin-left: 5px;
+    }
+.banner-btn button.banner-btn-1 a, .banner-btn button.banner-btn-2 a {
+        font-size: 13px;
+    }
+        h2.content-heading {
+        font-size: 24px;
+    }
+        .choose-us details h5 {
+        font-size: 16px;
+    }
+        .testimonial-content h2 {
+        font-size: 28px;
+    }
+
+
+}
